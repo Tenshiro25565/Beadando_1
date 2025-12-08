@@ -1,0 +1,218 @@
+[
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "dfs",
+    "expected": "abcd",
+    "actual": "abcd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "bfs",
+    "expected": "abd",
+    "actual": "abd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "hill-climbing",
+    "expected": "abcd",
+    "actual": "abcd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "best-first",
+    "expected": "abcd",
+    "actual": "abcd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "beam",
+    "expected": "abd",
+    "actual": "abd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "branch-and-bound",
+    "expected": "acd",
+    "actual": "acd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "branch-and-bound-heuristic",
+    "expected": "acd",
+    "actual": "acd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "branch-and-bound-extended-set",
+    "expected": "acd",
+    "actual": "acd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_1",
+    "algorithm": "A*",
+    "expected": "acd",
+    "actual": "acd",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "dfs",
+    "expected": "SACDEFG",
+    "actual": "SACDEFG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "bfs",
+    "expected": "SACEG",
+    "actual": "SACEG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "hill-climbing",
+    "expected": "SADHFG",
+    "actual": "SADHFG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "best-first",
+    "expected": "SADEG",
+    "actual": "SADEG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "beam",
+    "expected": "SBYCEG",
+    "actual": "SBYCEG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "branch-and-bound",
+    "expected": "SBCEG",
+    "actual": "SBCEG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "branch-and-bound-extended-set",
+    "expected": "SBCEG",
+    "actual": "SBCEG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "branch-and-bound-heuristic",
+    "expected": "SBCEG",
+    "actual": "SBCEG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_2",
+    "algorithm": "A*",
+    "expected": "SBCEG",
+    "actual": "SBCEG",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "dfs",
+    "expected": "sxwg",
+    "actual": "sxwg",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "bfs",
+    "expected": "sxwg",
+    "actual": "sxwg",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "hill-climbing",
+    "expected": "sywg",
+    "actual": "sywg",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "best-first",
+    "expected": "sywg",
+    "actual": "sywg",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "beam",
+    "expected": "sywg",
+    "actual": "sywg",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "branch-and-bound",
+    "expected": "sxwg",
+    "actual": "sxwg",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "branch-and-bound-extended-set",
+    "expected": "sxwg",
+    "actual": "sxwg",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "branch-and-bound-heuristic",
+    "expected": "szwg",
+    "actual": "szwg",
+    "ok": true,
+    "error": null
+  },
+  {
+    "graphId": "GRAPH_3",
+    "algorithm": "A*",
+    "expected": "sywg",
+    "actual": "sywg",
+    "ok": true,
+    "error": null
+  }
+]
